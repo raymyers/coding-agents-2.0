@@ -1,6 +1,6 @@
 # Coding Agents 1.0
 
-**Coding Agents 1.0** is a set of assumptions that took hold during the initial popularity of coding agents in the AI Gold Rush. The design can be seen as a series of enhancements to the 2022 ReAct architecture. This includes CodeAct (2024), SWE-Agent (2024), and products that followed. There were also social assumptions shaped by funding incentives and AGI (Artificial General Intelligence) ideology.
+**Coding Agents 1.0** is a set of assumptions that took hold during the initial popularity of coding agents in the AI Gold Rush. The design can be viewed as a series of enhancements to the 2022 ReAct loop architecture. This includes CodeAct (2024), SWE-Agent (2024), and products that followed. There were also social assumptions shaped by funding incentives and AGI (Artificial General Intelligence) ideology.
 
 ## Terms 
 
@@ -20,7 +20,7 @@ A **Coding Agent** is typically an LLM chat loop that calls tools, where the too
 
 ## Social assumptions
 
-Vendors present coding agents as directly analogous to developers (people) and on the verge of surpassing them, feeding these assumptions:
+Vendors present coding agents as directly interchangable with developers (people) and on the verge of surpassing them, feeding these assumptions:
 
 * Agents as virtual employees
 * Generating more code or spending more tokens is considered better (Tokenmaxxing).

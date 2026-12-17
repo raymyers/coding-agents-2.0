@@ -1,4 +1,4 @@
-# Coding Agency
+# Coding Agents 2.0
 
 Coding Agents represent a vast economic opportunity that is being squandered due to bad ergonomics. We should get *agency* from agents.
 
@@ -15,7 +15,7 @@ We are building support for balanced approaches and sharing our directions on so
 * Teams succeed together
 * Adoption is not forced
 
-By examining the assumptions of [Coding Agents 1.0](./v1-explained.md) in light of these new foundations, we will promote tools that better meet our needs.
+By updating the assumptions of [Coding Agents 1.0](./v1-explained.md) in light of these new foundations, we will promote tools that better meet our needs.
 
 ## Introductory reading
 
@@ -29,6 +29,6 @@ By examining the assumptions of [Coding Agents 1.0](./v1-explained.md) in light 
 
 # Show support
 
-Please :star: this repo to show interest. See issue #1 to leave a note and join the community.
+Please :star: this repo to show interest. See issue #1 to leave a note and join the community. Thank you!
 
-Thank you!
+*Coding Agents 2.0 is an initiative of [The Coding Agency](https://thecodingagency.org).*

@@ -1,4 +1,4 @@
-# Principles
+# Wishlist
 
 ## Contributors add value by being cognitively engaged
 
@@ -23,7 +23,6 @@ Code is communication. When we say that code is **readable**, that means that co
 There are now at least 6 agent benchmarks that show maintainability effects over time: SlopCodeBench, EvoClaw, SWE-CI, SWE-Chain, SWE-Interact, ContextRotBench.
 
 ## Usable abstractions are intentionally designed
-
 
 ## Tools are for people to use, not compete with
 
