@@ -29,6 +29,6 @@ By updating the assumptions of [Coding Agents 1.0](./v1-explained.md) in light o
 
 # Show support
 
-Please :star: this repo to show interest. See issue #1 to leave a note and join the community. Thank you!
+Please :star: this repo to show interest. See [issue #1](https://github.com/raymyers/coding-agents-2.0/issues/1) to leave a note and join the community. Thank you!
 
 *Coding Agents 2.0 is an initiative of [The Coding Agency](https://thecodingagency.org).*
